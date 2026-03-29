@@ -13,3 +13,33 @@ h1 {
     color: darkblue;
     margin-bottom: 10px;
 }   
+
+h1 {
+  animation: color-change 3s infinite;
+  color: sienna;
+  font-size: 26px;
+  font-family: poppins, sans-serif;
+}
+
+@keyframes color-change {
+  0% { color: darkblue; }
+  25% { color: red; }
+  50% { color: green; }
+  75% { color: orange; }
+  100% { color: darkblue; }
+}
+
+h2 {
+    animation: color-change 3s infinite;
+    color:black;
+    font-size: 20px;
+    font-family: poppins, sans-serif;
+}
+
+@keyframes color-change {
+    0% { color: red; }
+    25% { color: darkgreen; }
+    50% { color: green; }
+    75% { color: orange; }
+    100% { color: black; }
+}
